@@ -1,0 +1,5 @@
+Only needed if the installer could not download it for you.
+Put the Zealot Camera Mod v1.2 download here (the .rar file as it is, or its unpacked content).
+تحتاجه فقط إن لم يستطع المثبّت تحميله.
+ضع هنا ملف Zealot Camera Mod v1.2 كما حمّلته، أو محتواه بعد فك الضغط.
+https://github.com/zealottormunds/sh4modloader/releases

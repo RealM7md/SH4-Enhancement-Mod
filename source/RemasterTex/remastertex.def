@@ -1,0 +1,5 @@
+LIBRARY RemasterTex
+EXPORTS
+    LoadPlugin
+    Update
+    UnloadPlugin

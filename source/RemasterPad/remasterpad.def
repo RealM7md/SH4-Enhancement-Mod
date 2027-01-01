@@ -1,0 +1,5 @@
+LIBRARY RemasterPad
+EXPORTS
+    LoadPlugin
+    Update
+    UnloadPlugin

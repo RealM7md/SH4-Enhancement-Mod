@@ -1,0 +1,5 @@
+LIBRARY RemasterAim
+EXPORTS
+    LoadPlugin
+    Update
+    UnloadPlugin

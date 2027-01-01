@@ -1,0 +1,5 @@
+LIBRARY RemasterArabic
+EXPORTS
+    LoadPlugin
+    Update
+    UnloadPlugin

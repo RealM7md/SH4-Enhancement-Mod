@@ -1,0 +1,3 @@
+Zig 0.17.1, for each plugin:
+zig cc -target x86-windows-gnu -shared -O2 -s -Wall -mstackrealign -o NAME.dll NAME.c NAME.def (RemasterAim also needs -luser32)
+Controls2D source: https://github.com/andrewjose/sh4-2dcontrols-mod
