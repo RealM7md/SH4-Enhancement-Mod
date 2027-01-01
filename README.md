@@ -5,6 +5,11 @@ An enhancement mod for the GOG version of Silent Hill 4: The Room, with a newer 
 
 **[Download from Releases](../../releases/latest)**
 
+### Before and after
+![](docs/before-after.gif)
+
+[Full clip with sound](docs/before-after.mp4)
+
 ### Walking and turning
 ![](docs/movement.gif)
 

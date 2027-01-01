@@ -5,6 +5,11 @@
 
 **[التحميل من صفحة Releases](../../releases/latest)**
 
+### قبل وبعد
+![](docs/before-after.gif)
+
+[المقطع الكامل بالصوت](docs/before-after.mp4)
+
 ### المشي والدوران
 ![](docs/movement.gif)
 
