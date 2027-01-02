@@ -3,7 +3,7 @@ Mod developed by Mohammed Alzanbahi. العربية: `README-AR.md`
 
 An enhancement mod for the GOG version of Silent Hill 4: The Room, with a newer camera, modern controls and sharper textures. It also adds a full Arabic translation as a language option in the Settings menu.
 
-**[Download from Releases](../../releases/latest)**
+**[Download the installer: SH4-Mod-Setup.exe](../../releases/latest/download/SH4-Mod-Setup.exe)** (under 1 MB) · [All files](../../releases/latest)
 
 ### Before and after
 ![](docs/before-after.gif)
@@ -44,6 +44,16 @@ An enhancement mod for the GOG version of Silent Hill 4: The Room, with a newer 
 - Windows 10 or 11, and an Xbox or other XInput controller.
 
 ## Install
+![](docs/setup-en.jpg)
+
+1. Download [SH4-Mod-Setup.exe](../../releases/latest/download/SH4-Mod-Setup.exe) and open it. It finds the game by itself; if not, press Choose and pick `SILENT HILL 4.exe`.
+2. Choose the parts you want, agree to the Zealot camera mod download, and press Install.
+
+It downloads the rest (about 4.2 GB with everything) and continues from where it stopped if the connection drops. With everything selected, keep about 13 GB free while installing; the game folder grows by about 8.5 GB.
+
+The program is not signed, so Windows may say "Windows protected your PC": press More info, then Run anyway. Its source is in `source/Setup`, and its SHA-256 is in `SHA256SUMS.txt` on the release page.
+
+### Manual install
 1. From Releases, download all seven files into one folder: the main file, ArabicMedia and the five HDTextures parts (about 4.2 GB).
 2. Unpack only the main file, `SH4-Enhancement-Mod-1.0.0.zip`. Leave the others zipped where they are.
 3. Close the game and run `Install.bat` from the unpacked folder.
@@ -58,11 +68,11 @@ LT ready weapon, RT attack, B dodge/back, A action, X item info, Y items, LB run
 Movement and resolution options are stored in the save, so set them once in Settings: Head Motion to Off, First Person Movement to the second value. The installer and uninstaller never touch saves.
 
 ## Uninstall
-Switch the game to English, close it, then run `Uninstall.bat`. Game files go back to how they were before installing.
+Switch the game to English and close it. Then open `SH4-Mod-Setup.exe` again and press Remove the mod, or run `Uninstall.bat`. Either one works, whichever way you installed. Game files go back to how they were before installing.
 
 ## Troubleshooting
 - "Unsupported game version": repair the game in GOG Galaxy, then install again.
-- "Not writable": run `Install.bat` as administrator.
+- "Not writable": run the program or `Install.bat` as administrator.
 - Low frame rate: in `dxcfg.ini` change `msaa_8x` to `msaa_4x`.
 - Logs: `Remaster*.log` and `Controls2D.log` in `plugins`.
 
